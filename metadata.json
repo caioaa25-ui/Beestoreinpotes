@@ -1,0 +1,7 @@
+{
+  "name": "Bê Story Imports",
+  "description": "Premium Marketplace de Importados com sistema de afiliados integrado.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
